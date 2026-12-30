@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#030712">
+    <meta name="theme-color" content="#1b1e20">
     <title>Rockin D Gunworks, LLC | Gunsmith in Palmer, TX</title>
     <meta name="description" content="Licensed FFL gunsmith Dwayne Joiner. Firearm repair, restoration, customization, and FFL transfers at 631 Willow Creek Rd, Palmer, TX. Transfers $15 LTC / $20 non-LTC. 20% off cleanings for first responders and military. Call 972-989-8850.">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23030712'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23f59e0b' stroke-width='4'/%3E%3Cline x1='32' y1='6' x2='32' y2='20' stroke='%23f59e0b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='32' y1='44' x2='32' y2='58' stroke='%23f59e0b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='6' y1='32' x2='20' y2='32' stroke='%23f59e0b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='44' y1='32' x2='58' y2='32' stroke='%23f59e0b' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%23f59e0b'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231b1e20'/%3E%3Cg transform='rotate(-10 32 30)'%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='36' fill='%23d1aa62'%3ED%3C/text%3E%3C/g%3E%3Cpath d='M16 46 Q32 54 48 46' fill='none' stroke='%239f3e20' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
     <link rel="canonical" href="https://rockindgunworks.com/">
     <link rel="preload" as="image" href="images/dwayne-bench-hero.jpg" fetchpriority="high">
     <meta property="og:type" content="website">
@@ -54,455 +54,393 @@
         ]
     }
     </script>
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            50: '#fff8f1',
-                            100: '#ffefdb',
-                            500: '#f59e0b', // Amber
-                            600: '#d97706',
-                            900: '#78350f',
-                        },
-                        dark: {
-                            800: '#1f2937',
-                            900: '#111827',
-                            950: '#030712',
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'system-ui', 'sans-serif'],
-                        heading: ['Oswald', 'system-ui', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Roboto+Slab:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 
-    <style>
-        /* Custom Styles for styling touches */
-        .glass-panel {
-            background: rgba(31, 41, 55, 0.8);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        .hero-photo {
-            background-image: url('images/dwayne-bench-hero.jpg');
-            background-size: cover;
-            background-position: 35% 18%;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body class="bg-dark-950 text-gray-300 font-sans antialiased overflow-x-hidden">
+<body>
+    <a href="#main-content" class="sr-only skip-link">Skip to main content</a>
 
-    <!-- Skip Link -->
-    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:bg-brand-500 focus:text-dark-950 focus:font-bold focus:px-4 focus:py-2 focus:rounded-md">
-        Skip to main content
-    </a>
+    <!-- Primary Navigation -->
+    <nav class="site-nav on-dark" aria-label="Primary">
+        <div class="container nav-inner">
+            <a href="#" class="brand">
+                <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                    <rect x="2" y="2" width="60" height="60" rx="4" fill="#25292c" stroke="#d1aa62" stroke-width="2"/>
+                    <g transform="rotate(-10 32 30)">
+                        <text x="32" y="40" text-anchor="middle" font-family="'Roboto Slab', Georgia, serif" font-weight="800" font-size="34" fill="#f1ece2">D</text>
+                    </g>
+                    <path d="M16 46 Q32 54 48 46" stroke="#d1aa62" stroke-width="3.5" stroke-linecap="round"/>
+                </svg>
+                <span class="brand-text">
+                    <span class="brand-name">Rockin D Gunworks</span>
+                    <span class="brand-sub">Palmer, TX &middot; Licensed FFL</span>
+                </span>
+            </a>
 
-    <!-- Navbar -->
-    <nav aria-label="Primary" class="fixed w-full z-50 glass-panel border-b border-gray-800 transition-all duration-300" id="navbar">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <div class="flex-shrink-0 flex items-center">
-                    <a href="#" class="font-heading text-2xl font-bold text-white tracking-wider uppercase flex items-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded">
-                        <i class="fa-solid fa-crosshairs text-brand-500" aria-hidden="true"></i>
-                        Rockin D <span class="text-brand-500">Gunworks</span>
-                    </a>
-                </div>
-                
-                <!-- Desktop Menu -->
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="#services" class="text-sm font-medium hover:text-brand-500 transition-colors uppercase tracking-wide focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded px-1">Services</a>
-                    <a href="#about" class="text-sm font-medium hover:text-brand-500 transition-colors uppercase tracking-wide focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded px-1">Why Us</a>
-                    <a href="#contact" class="text-sm font-medium hover:text-brand-500 transition-colors uppercase tracking-wide focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded px-1">Contact</a>
-                    <a href="tel:+19729898850" class="flex items-center gap-2 text-brand-500 font-bold px-4 py-2 rounded-md border border-brand-500/30 bg-brand-500/10 hover:bg-brand-500 hover:text-white transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
-                        <i class="fa-solid fa-phone" aria-hidden="true"></i> 972-989-8850
-                    </a>
-                </div>
-
-                <!-- Mobile menu button -->
-                <div class="md:hidden flex items-center">
-                    <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="text-gray-300 hover:text-white p-2 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
-                        <i class="fa-solid fa-bars text-2xl" aria-hidden="true"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-dark-900 border-b border-gray-800 absolute w-full">
-            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-                <a href="#services" class="mobile-link block px-3 py-2 text-base font-medium hover:bg-dark-800 hover:text-brand-500 rounded-md">Services</a>
-                <a href="#about" class="mobile-link block px-3 py-2 text-base font-medium hover:bg-dark-800 hover:text-brand-500 rounded-md">Why Us</a>
-                <a href="#contact" class="mobile-link block px-3 py-2 text-base font-medium hover:bg-dark-800 hover:text-brand-500 rounded-md">Contact</a>
-                <a href="tel:+19729898850" class="block px-3 py-2 text-base font-medium text-brand-500 hover:bg-dark-800 rounded-md">
-                    <i class="fa-solid fa-phone mr-2" aria-hidden="true"></i> 972-989-8850
+            <div class="nav-links">
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#transfers" class="nav-link">Transfers</a>
+                <a href="#shop" class="nav-link">The Shop</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="tel:+19729898850" class="btn btn--primary btn--sm">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    972-989-8850
                 </a>
             </div>
+
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <line x1="3" y1="12" x2="21" y2="12"/>
+                    <line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#services" class="mobile-link">Services</a>
+            <a href="#transfers" class="mobile-link">Transfers</a>
+            <a href="#shop" class="mobile-link">The Shop</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="tel:+19729898850">Call 972-989-8850</a>
         </div>
     </nav>
 
     <main id="main-content">
-    <!-- Hero Section -->
-    <header class="relative pt-20 pb-32 flex content-center items-center justify-center min-h-[90vh]">
-        <div class="absolute top-0 w-full h-full hero-photo" aria-hidden="true">
-            <span id="blackOverlay" class="w-full h-full absolute bg-dark-950/60"></span>
-        </div>
-        <div class="container relative mx-auto px-4 z-10 text-center">
-            <div class="max-w-3xl mx-auto">
-                <div class="inline-block px-4 py-1 mb-6 border border-brand-500/50 rounded-full bg-brand-500/10 text-brand-500 text-sm font-semibold tracking-wider uppercase">
-                    Licensed FFL | Palmer, Texas
-                </div>
-                <h1 class="text-white font-heading font-bold text-5xl md:text-7xl mb-6 uppercase tracking-tight leading-tight">
-                    Expert Gunsmith <br>
-                    <span class="text-brand-500">Services</span>
-                </h1>
-                <p class="mt-4 text-lg md:text-xl text-gray-200 mb-10 font-light">
-                    Licensed FFL gunsmith Dwayne Joiner. <br class="hidden sm:block"> Firearm repair, restoration, and customization at 631 Willow Creek Rd in Palmer, Texas.
-                </p>
-                <div class="flex justify-center gap-4 flex-col sm:flex-row">
-                    <a href="#contact" class="bg-brand-500 hover:bg-brand-600 text-white font-bold py-4 px-8 rounded uppercase tracking-wider transition-all transform hover:-translate-y-1 shadow-lg shadow-brand-500/30 focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
-                        Get Your Quote Today
-                    </a>
-                    <a href="#services" class="bg-dark-950/40 border-2 border-gray-400 hover:border-white text-white font-bold py-4 px-8 rounded uppercase tracking-wider transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
-                        Explore Services
-                    </a>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Services Section -->
-    <section id="services" class="py-24 bg-dark-900 relative border-t border-gray-800">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-5xl font-heading font-bold text-white uppercase tracking-wider mb-4">Our <span class="text-brand-500">Services</span></h2>
-                <div class="w-24 h-1 bg-brand-500 mx-auto rounded-full"></div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Service 1 -->
-                <div class="bg-dark-800 p-8 rounded-xl border border-gray-800 hover:border-brand-500 transition-all duration-300 group hover:-translate-y-2 shadow-xl shadow-black/20">
-                    <div class="w-14 h-14 bg-dark-900 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-500 transition-colors">
-                        <i class="fa-solid fa-wrench text-2xl text-brand-500 group-hover:text-white" aria-hidden="true"></i>
-                    </div>
-                    <h3 class="text-xl font-heading font-bold text-white uppercase mb-3 tracking-wide">Firearm Repair</h3>
-                    <p class="text-gray-400 leading-relaxed">
-                        Complete repair services for rifles, shotguns, handguns, and specialty firearms. From simple fixes to complex mechanical issues.
-                    </p>
-                </div>
-
-                <!-- Service 2 -->
-                <div class="bg-dark-800 p-8 rounded-xl border border-gray-800 hover:border-brand-500 transition-all duration-300 group hover:-translate-y-2 shadow-xl shadow-black/20">
-                    <div class="w-14 h-14 bg-dark-900 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-500 transition-colors">
-                        <i class="fa-solid fa-cogs text-2xl text-brand-500 group-hover:text-white" aria-hidden="true"></i>
-                    </div>
-                    <h3 class="text-xl font-heading font-bold text-white uppercase mb-3 tracking-wide">Custom Modifications</h3>
-                    <p class="text-gray-400 leading-relaxed">
-                        Precision modifications and upgrades tailored to your specific needs and preferences. Enhance performance and functionality.
-                    </p>
-                </div>
-
-                <!-- Service 3 -->
-                <div class="bg-dark-800 p-8 rounded-xl border border-gray-800 hover:border-brand-500 transition-all duration-300 group hover:-translate-y-2 shadow-xl shadow-black/20">
-                    <div class="w-14 h-14 bg-dark-900 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-500 transition-colors">
-                        <i class="fa-solid fa-wand-magic-sparkles text-2xl text-brand-500 group-hover:text-white" aria-hidden="true"></i>
-                    </div>
-                    <h3 class="text-xl font-heading font-bold text-white uppercase mb-3 tracking-wide">Restoration Services</h3>
-                    <p class="text-gray-400 leading-relaxed">
-                        Bring vintage and antique firearms back to their original glory. Expert restoration maintaining historical accuracy.
-                    </p>
-                </div>
-
-                <!-- Service 4 -->
-                <div class="bg-dark-800 p-8 rounded-xl border border-gray-800 hover:border-brand-500 transition-all duration-300 group hover:-translate-y-2 shadow-xl shadow-black/20">
-                    <div class="w-14 h-14 bg-dark-900 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-500 transition-colors">
-                        <i class="fa-solid fa-bullseye text-2xl text-brand-500 group-hover:text-white" aria-hidden="true"></i>
-                    </div>
-                    <h3 class="text-xl font-heading font-bold text-white uppercase mb-3 tracking-wide">Accuracy Tuning</h3>
-                    <p class="text-gray-400 leading-relaxed">
-                        Precision barrel work, trigger jobs, and accuracy enhancements to improve your firearm's performance.
-                    </p>
-                </div>
-
-                <!-- Service 5 -->
-                <div class="bg-dark-800 p-8 rounded-xl border border-gray-800 hover:border-brand-500 transition-all duration-300 group hover:-translate-y-2 shadow-xl shadow-black/20">
-                    <div class="w-14 h-14 bg-dark-900 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-500 transition-colors">
-                        <i class="fa-solid fa-shield-halved text-2xl text-brand-500 group-hover:text-white" aria-hidden="true"></i>
-                    </div>
-                    <h3 class="text-xl font-heading font-bold text-white uppercase mb-3 tracking-wide">Cleaning & Maintenance</h3>
-                    <p class="text-gray-400 leading-relaxed">
-                        Professional cleaning, maintenance, and preventive care to keep your firearms in optimal condition. First responders and military receive 20% off cleanings.
-                    </p>
-                </div>
-
-                <!-- Service 6 -->
-                <div class="bg-dark-800 p-8 rounded-xl border border-gray-800 hover:border-brand-500 transition-all duration-300 group hover:-translate-y-2 shadow-xl shadow-black/20">
-                    <div class="w-14 h-14 bg-dark-900 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-500 transition-colors">
-                        <i class="fa-solid fa-file-invoice text-2xl text-brand-500 group-hover:text-white" aria-hidden="true"></i>
-                    </div>
-                    <h3 class="text-xl font-heading font-bold text-white uppercase mb-3 tracking-wide">FFL Transfers</h3>
-                    <p class="text-gray-400 leading-relaxed mb-4">
-                        Licensed FFL transfers into the shop. Bring a valid ID. Texas LTC holders pay a lower transfer fee. Multiple guns in one transfer add a flat $5, not $5 per gun.
-                    </p>
-                    <ul class="text-sm text-gray-300 space-y-2">
-                        <li class="flex justify-between gap-4"><span>Texas LTC</span><span class="text-white font-medium">$15</span></li>
-                        <li class="flex justify-between gap-4"><span>Non-LTC</span><span class="text-white font-medium">$20</span></li>
-                        <li class="flex justify-between gap-4"><span>Multiple guns (flat add-on, not per gun)</span><span class="text-white font-medium">+$5</span></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About & Details Section -->
-    <section id="about" class="py-24 bg-dark-950 border-t border-gray-800">
-        <div class="container mx-auto px-4 max-w-6xl">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
-                <!-- Why Choose Us -->
+        <!-- Hero -->
+        <header class="hero on-dark">
+            <div class="container hero-grid">
                 <div>
-                    <h2 class="text-3xl font-heading font-bold text-white uppercase tracking-wider mb-6">Why Choose <span class="text-brand-500">Rockin D?</span></h2>
-                    <div class="w-16 h-1 bg-brand-500 rounded-full mb-8"></div>
-                    
-                    <ul class="space-y-4 mb-12">
-                        <li class="flex items-center gap-4 text-lg text-gray-300">
-                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-500/20 text-brand-500 flex items-center justify-center">
-                                <i class="fa-solid fa-check" aria-hidden="true"></i>
-                            </span>
-                            Licensed FFL gunsmith and transfers
-                        </li>
-                        <li class="flex items-center gap-4 text-lg text-gray-300">
-                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-500/20 text-brand-500 flex items-center justify-center">
-                                <i class="fa-solid fa-check" aria-hidden="true"></i>
-                            </span>
-                            20% off cleanings for first responders and military
-                        </li>
-                        <li class="flex items-center gap-4 text-lg text-gray-300">
-                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-500/20 text-brand-500 flex items-center justify-center">
-                                <i class="fa-solid fa-check" aria-hidden="true"></i>
-                            </span>
-                            Quality workmanship guaranteed
-                        </li>
-                        <li class="flex items-center gap-4 text-lg text-gray-300">
-                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-500/20 text-brand-500 flex items-center justify-center">
-                                <i class="fa-solid fa-check" aria-hidden="true"></i>
-                            </span>
-                            Competitive pricing
-                        </li>
-                        <li class="flex items-center gap-4 text-lg text-gray-300">
-                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-500/20 text-brand-500 flex items-center justify-center">
-                                <i class="fa-solid fa-check" aria-hidden="true"></i>
-                            </span>
-                            Fast turnaround times
-                        </li>
-                        <li class="flex items-center gap-4 text-lg text-gray-300">
-                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-500/20 text-brand-500 flex items-center justify-center">
-                                <i class="fa-solid fa-check" aria-hidden="true"></i>
-                            </span>
-                            All makes and models accepted
-                        </li>
-                    </ul>
-
-                    <img src="images/dwayne-bench.jpg" alt="Dwayne Joiner at the workbench at Rockin D Gunworks" width="768" height="1024" loading="lazy" decoding="async" class="w-full h-80 object-cover object-[18%_12%] rounded-xl border border-gray-800 mb-8">
-
-                    <div class="bg-dark-800 p-8 rounded-xl border border-gray-800">
-                        <h3 class="text-xl font-heading font-bold text-white uppercase mb-6 flex items-center gap-3">
-                            <i class="fa-regular fa-clock text-brand-500" aria-hidden="true"></i> Business Hours
-                        </h3>
-                        <div class="space-y-3 text-gray-300">
-                            <div class="flex justify-between border-b border-gray-700 pb-2">
-                                <span>Monday</span>
-                                <span class="text-brand-500 font-medium">Closed</span>
-                            </div>
-                            <div class="flex justify-between border-b border-gray-700 pb-2">
-                                <span>Tuesday - Friday</span>
-                                <span class="text-white font-medium">9:00 AM - 5:00 PM</span>
-                            </div>
-                            <div class="flex justify-between border-b border-gray-700 pb-2">
-                                <span>Saturday</span>
-                                <span class="text-white font-medium">9:00 AM - 12:00 PM</span>
-                            </div>
-                            <div class="flex justify-between pb-2">
-                                <span>Sunday</span>
-                                <span class="text-brand-500 font-medium">Closed</span>
-                            </div>
-                        </div>
+                    <p class="hero-eyebrow">631 Willow Creek Rd &middot; Palmer, Texas</p>
+                    <h1 class="hero-title">Work Done Right<br><span>at the Bench.</span></h1>
+                    <p class="hero-copy">
+                        Straightforward gunsmithing by Dwayne Joiner—repair, restoration, custom work, and licensed FFL transfers for rifles, shotguns, and handguns.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="tel:+19729898850" class="btn btn--primary">
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            Call 972-989-8850
+                        </a>
+                        <a href="#transfers" class="btn btn--outline-light">See Transfer Rates</a>
+                    </div>
+                    <div class="hero-meta">
+                        <span>Tue–Fri 9am–5pm</span>
+                        <span>Sat 9am–12pm</span>
+                        <span>Closed Sun &amp; Mon</span>
                     </div>
                 </div>
 
-                <!-- Contact Info Panel -->
-                <div class="rounded-2xl overflow-hidden border border-gray-800 bg-dark-800 flex flex-col">
-                    <img src="images/dwayne-door-portrait-graphite.jpg" alt="Dwayne Joiner at Rockin D Gunworks, Palmer, Texas" width="410" height="337" loading="lazy" decoding="async" class="w-full h-auto">
-                    <div class="p-8 sm:p-12">
-                        <h2 class="text-3xl font-heading font-bold text-white uppercase tracking-wider mb-2">Get In Touch</h2>
-                        <p class="text-brand-500 font-medium uppercase tracking-widest text-sm mb-8">Rockin D Gunworks, LLC</p>
-                        
-                        <div class="space-y-6">
-                            <div class="flex items-start gap-4">
-                                <div class="w-12 h-12 rounded-lg bg-dark-900 border border-gray-700 flex items-center justify-center flex-shrink-0 text-brand-500">
-                                    <i class="fa-solid fa-user-tie text-xl" aria-hidden="true"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-gray-400 text-sm uppercase tracking-wider">Master Gunsmith</h3>
-                                    <p class="text-white font-medium text-lg">Dwayne Joiner</p>
-                                    <p class="text-brand-500 text-sm mt-1">Licensed FFL</p>
-                                </div>
+                <figure class="hero-frame">
+                    <img src="images/dwayne-bench-hero.jpg" alt="Dwayne Joiner working at the bench at Rockin D Gunworks" width="600" height="424" decoding="async" fetchpriority="high" class="hero-photo">
+                    <figcaption class="photo-caption">
+                        <span>Dwayne Joiner &middot; At the Bench</span>
+                        <span>Palmer, TX</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </header>
+
+        <!-- Quick Rate Strip -->
+        <div class="rate-strip" aria-label="Published shop rates">
+            <div class="container rate-strip-grid">
+                <div class="rate-item">
+                    <div class="rate-value">$15</div>
+                    <div class="rate-label">Texas LTC Transfer</div>
+                </div>
+                <div class="rate-item">
+                    <div class="rate-value">$20</div>
+                    <div class="rate-label">Non-LTC Transfer</div>
+                </div>
+                <div class="rate-item">
+                    <div class="rate-value">+$5</div>
+                    <div class="rate-label">Flat Multi-Gun Add-On</div>
+                </div>
+                <div class="rate-item">
+                    <div class="rate-value">20% Off</div>
+                    <div class="rate-label">Cleanings &middot; Military &amp; First Resp.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Section -->
+        <section id="services" class="section section--parchment">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">Bench Services</p>
+                        <h2 class="section-title">What We Work On</h2>
+                    </div>
+                    <p class="section-lead">All makes and models welcome—from everyday carry handguns and hunting rifles to vintage family heirlooms.</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-row">
+                        <span class="service-num">01</span>
+                        <div>
+                            <h3 class="service-title">Firearm Repair</h3>
+                            <p class="service-desc">Complete troubleshooting and repair for rifles, shotguns, handguns, and specialty firearms—from quick part swaps to complex mechanical issues.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-row">
+                        <span class="service-num">02</span>
+                        <div>
+                            <h3 class="service-title">Custom Modifications</h3>
+                            <p class="service-desc">Precision modifications, mounting, and upgrades tailored to how you shoot, built for dependable function and clean fitment.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-row">
+                        <span class="service-num">03</span>
+                        <div>
+                            <h3 class="service-title">Restoration Services</h3>
+                            <p class="service-desc">Bring vintage and antique firearms back to reliable working order while respecting their original character and historical details.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-row">
+                        <span class="service-num">04</span>
+                        <div>
+                            <h3 class="service-title">Accuracy Tuning</h3>
+                            <p class="service-desc">Barrel work, trigger jobs, and careful mechanical tuning focused on crisp breaks and tighter groups downrange.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-row">
+                        <span class="service-num">05</span>
+                        <div>
+                            <h3 class="service-title">Cleaning &amp; Maintenance</h3>
+                            <p class="service-desc">Thorough strip-downs, cleaning, lubrication, and preventive checks to keep your firearms running safely and smoothly.</p>
+                            <span class="service-note">20% off cleanings for first responders &amp; military</span>
+                        </div>
+                    </article>
+
+                    <article class="service-row">
+                        <span class="service-num">06</span>
+                        <div>
+                            <h3 class="service-title">FFL Transfers</h3>
+                            <p class="service-desc">Straightforward inbound transfers handled directly at the shop. Lower rate for Texas LTC holders and a flat add-on for multiple firearms.</p>
+                            <a href="#transfers" class="service-link">View full transfer ledger &darr;</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FFL Transfer Ledger -->
+        <section id="transfers" class="section section--iron on-dark">
+            <div class="container ledger-grid">
+                <div class="ledger-card">
+                    <h2 class="ledger-card-title">FFL Transfer Fee Schedule</h2>
+                    <ul class="ledger-list">
+                        <li class="ledger-row">
+                            <div>
+                                <span class="ledger-name">Texas LTC Holder</span>
+                                <span class="ledger-sub">Standard inbound firearm transfer with valid Texas LTC</span>
                             </div>
-                            
-                            <div class="flex items-start gap-4">
-                                <div class="w-12 h-12 rounded-lg bg-dark-900 border border-gray-700 flex items-center justify-center flex-shrink-0 text-brand-500">
-                                    <i class="fa-solid fa-phone text-xl" aria-hidden="true"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-gray-400 text-sm uppercase tracking-wider">Phone</h3>
-                                    <a href="tel:+19729898850" class="text-white font-medium text-lg hover:text-brand-500 transition">972-989-8850</a>
-                                </div>
+                            <span class="ledger-price">$15</span>
+                        </li>
+                        <li class="ledger-row">
+                            <div>
+                                <span class="ledger-name">Non-LTC Transfer</span>
+                                <span class="ledger-sub">Standard inbound firearm transfer with valid government ID</span>
                             </div>
-                            
-                            <div class="flex items-start gap-4">
-                                <div class="w-12 h-12 rounded-lg bg-dark-900 border border-gray-700 flex items-center justify-center flex-shrink-0 text-brand-500">
-                                    <i class="fa-solid fa-location-dot text-xl" aria-hidden="true"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-gray-400 text-sm uppercase tracking-wider">Location</h3>
-                                    <a href="https://maps.google.com/?q=631+Willow+Creek+Rd,+Palmer,+TX+75152" target="_blank" rel="noopener noreferrer" class="text-white font-medium text-lg hover:text-brand-500 transition">
-                                        631 Willow Creek Rd<br>Palmer, TX 75152
-                                    </a>
-                                </div>
+                            <span class="ledger-price">$20</span>
+                        </li>
+                        <li class="ledger-row">
+                            <div>
+                                <span class="ledger-name">Additional Firearms (Same Transfer)</span>
+                                <span class="ledger-sub">Flat add-on fee—not charged per gun</span>
                             </div>
+                            <span class="ledger-price">+$5</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <p class="eyebrow">Transfer Checklist</p>
+                    <h3 class="ledger-aside-title">Before You Head Over</h3>
+                    <ul class="checklist">
+                        <li><strong>Valid ID:</strong> Bring a current government-issued photo ID with your correct address.</li>
+                        <li><strong>Texas LTC:</strong> Bring your license to carry if applicable to receive the $15 transfer rate.</li>
+                        <li><strong>Multi-gun orders:</strong> Multiple firearms arriving on the same transfer add a single flat $5 fee.</li>
+                        <li><strong>Call ahead:</strong> Give Dwayne a quick ring at <a href="tel:+19729898850" style="color:#d1aa62;text-decoration:underline;text-underline-offset:3px;">972-989-8850</a> if you need FFL info sent to your seller.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Shop & Gunsmith -->
+        <section id="shop" class="section section--parchment">
+            <div class="container about-grid">
+                <div class="about-aside">
+                    <figure class="portrait-figure">
+                        <div class="portrait-frame">
+                            <img src="images/dwayne-door-portrait-graphite.jpg" alt="Dwayne Joiner standing beside the wooden Rockin D Gunworks sign in Palmer, Texas" width="410" height="337" loading="lazy" decoding="async" class="portrait-img">
+                        </div>
+                        <figcaption class="portrait-caption">Dwayne Joiner &middot; 631 Willow Creek Rd, Palmer, TX</figcaption>
+                    </figure>
+
+                    <div class="hours-card">
+                        <h3 class="hours-title">Shop Hours</h3>
+                        <table class="hours-table">
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Monday</th>
+                                    <td class="hours-closed">Closed</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Tuesday – Friday</th>
+                                    <td>9:00 AM – 5:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Saturday</th>
+                                    <td>9:00 AM – 12:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Sunday</th>
+                                    <td class="hours-closed">Closed</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div>
+                    <p class="eyebrow">About the Shop</p>
+                    <h2 class="section-title">No Runaround.<br>Just Honest Work.</h2>
+                    <p class="about-body">
+                        Rockin D Gunworks, LLC is an independent, licensed FFL gunsmithing shop in Palmer, Texas run directly by Dwayne Joiner. You talk to the gunsmith working on your firearm—no call centers, no guesswork, and clear pricing up front.
+                    </p>
+
+                    <ul class="why-list">
+                        <li><span class="why-dot" aria-hidden="true"></span>Licensed FFL gunsmith &amp; transfers</li>
+                        <li><span class="why-dot" aria-hidden="true"></span>20% off cleanings (military &amp; 1st resp.)</li>
+                        <li><span class="why-dot" aria-hidden="true"></span>Quality workmanship guaranteed</li>
+                        <li><span class="why-dot" aria-hidden="true"></span>Fair, competitive shop rates</li>
+                        <li><span class="why-dot" aria-hidden="true"></span>Practical turnaround times</li>
+                        <li><span class="why-dot" aria-hidden="true"></span>All makes &amp; models accepted</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact / Request a Quote -->
+        <section id="contact" class="section section--sand">
+            <div class="container">
+                <div class="contact-box">
+                    <p class="eyebrow">Request a Quote</p>
+                    <h2 class="section-title">Call or Text the Bench</h2>
+                    <p class="section-lead">
+                        Online quote submissions aren’t live yet—reach Dwayne directly by phone or text at 972-989-8850 so nothing gets lost.
+                    </p>
+
+                    <div class="contact-actions">
+                        <a href="tel:+19729898850" class="btn btn--primary">
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            Call 972-989-8850
+                        </a>
+                        <a href="sms:+19729898850" class="btn btn--outline-dark">
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                            </svg>
+                            Text Shop
+                        </a>
+                        <a href="https://maps.google.com/?q=631+Willow+Creek+Rd,+Palmer,+TX+75152" target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            Get Directions
+                        </a>
+                    </div>
+
+                    <div class="contact-details">
+                        <div>
+                            <h3 class="detail-label">Gunsmith</h3>
+                            <p class="detail-value">Dwayne Joiner &middot; Licensed FFL</p>
+                        </div>
+                        <div>
+                            <h3 class="detail-label">Address</h3>
+                            <p class="detail-value">
+                                <a href="https://maps.google.com/?q=631+Willow+Creek+Rd,+Palmer,+TX+75152" target="_blank" rel="noopener noreferrer">
+                                    631 Willow Creek Rd, Palmer, TX 75152
+                                </a>
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="detail-label">Helpful to Have Ready</h3>
+                            <p class="detail-value">Make, model, caliber &amp; issue (or LTC for transfers)</p>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Contact CTA Section -->
-    <section id="contact" class="py-24 bg-dark-900 border-t border-gray-800">
-        <div class="container mx-auto px-4 max-w-4xl">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-5xl font-heading font-bold text-white uppercase tracking-wider mb-4">Request a <span class="text-brand-500">Quote</span></h2>
-                <p class="text-gray-300 text-lg max-w-2xl mx-auto">Online quotes aren’t live yet—call or text Dwayne directly at <a href="tel:+19729898850" class="text-brand-500 font-medium hover:text-brand-600">972-989-8850</a> so your request never gets lost.</p>
-                <div class="w-24 h-1 bg-brand-500 mx-auto rounded-full mt-6"></div>
-            </div>
-
-            <div class="bg-dark-800 p-8 md:p-12 rounded-2xl border border-gray-800 shadow-2xl">
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
-                    <a href="tel:+19729898850" class="bg-brand-500 hover:bg-brand-600 text-white font-bold py-4 px-6 rounded-lg uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-lg shadow-brand-500/30 focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
-                        <i class="fa-solid fa-phone" aria-hidden="true"></i>
-                        <span>Call Now</span>
-                    </a>
-                    <a href="sms:+19729898850" class="bg-dark-900 hover:bg-gray-800 border border-gray-700 hover:border-brand-500 text-white font-bold py-4 px-6 rounded-lg uppercase tracking-wider transition-all flex items-center justify-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
-                        <i class="fa-solid fa-comment-sms text-brand-500" aria-hidden="true"></i>
-                        <span>Text Shop</span>
-                    </a>
-                    <a href="https://maps.google.com/?q=631+Willow+Creek+Rd,+Palmer,+TX+75152" target="_blank" rel="noopener noreferrer" class="bg-dark-900 hover:bg-gray-800 border border-gray-700 hover:border-brand-500 text-white font-bold py-4 px-6 rounded-lg uppercase tracking-wider transition-all flex items-center justify-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
-                        <i class="fa-solid fa-location-dot text-brand-500" aria-hidden="true"></i>
-                        <span>Directions</span>
-                    </a>
-                </div>
-
-                <div class="border-t border-gray-700 pt-8">
-                    <h3 class="text-lg font-heading font-bold text-white uppercase tracking-wider mb-4">Helpful Details to Have Ready</h3>
-                    <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-gray-300">
-                        <li class="flex items-start gap-3">
-                            <i class="fa-solid fa-check text-brand-500 mt-1" aria-hidden="true"></i>
-                            <span><strong class="text-white">Firearm details:</strong> Make, model, and caliber</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i class="fa-solid fa-check text-brand-500 mt-1" aria-hidden="true"></i>
-                            <span><strong class="text-white">Service needed:</strong> Repair, cleaning, custom work, or restoration</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i class="fa-solid fa-check text-brand-500 mt-1" aria-hidden="true"></i>
-                            <span><strong class="text-white">FFL transfers:</strong> Bring a valid ID (and Texas LTC if applicable)</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
     </main>
 
     <!-- Footer -->
-    <footer class="bg-dark-950 border-t border-gray-800 py-8">
-        <div class="container mx-auto px-4 text-center">
-            <a href="#" class="font-heading text-xl font-bold text-white tracking-wider uppercase flex items-center justify-center gap-2 mb-6 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded w-fit mx-auto px-2">
-                <i class="fa-solid fa-crosshairs text-brand-500" aria-hidden="true"></i>
-                Rockin D <span class="text-brand-500">Gunworks</span>
+    <footer class="site-footer on-dark">
+        <div class="container footer-inner">
+            <a href="#" class="brand">
+                <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                    <rect x="2" y="2" width="60" height="60" rx="4" fill="#25292c" stroke="#d1aa62" stroke-width="2"/>
+                    <g transform="rotate(-10 32 30)">
+                        <text x="32" y="40" text-anchor="middle" font-family="'Roboto Slab', Georgia, serif" font-weight="800" font-size="34" fill="#f1ece2">D</text>
+                    </g>
+                    <path d="M16 46 Q32 54 48 46" stroke="#d1aa62" stroke-width="3.5" stroke-linecap="round"/>
+                </svg>
+                <span class="brand-text">
+                    <span class="brand-name">Rockin D Gunworks</span>
+                    <span class="brand-sub">Licensed FFL &middot; Palmer, TX</span>
+                </span>
             </a>
-            <p class="text-gray-400 text-sm mb-2">
-                © <span id="currentYear"></span> Rockin D Gunworks, LLC. All rights reserved.
-            </p>
-            <p class="text-gray-300 text-sm mb-2">
-                <a href="https://maps.google.com/?q=631+Willow+Creek+Rd,+Palmer,+TX+75152" target="_blank" rel="noopener noreferrer" class="hover:text-brand-500 transition">631 Willow Creek Rd, Palmer, TX 75152</a>
-                <span class="text-gray-500"> · </span>
-                <a href="tel:+19729898850" class="hover:text-brand-500 transition">972-989-8850</a>
-            </p>
-            <p class="text-gray-400 text-sm">
-                Licensed FFL · Transfers $15 LTC / $20 non-LTC · Tue–Fri 9am–5pm · Sat 9am–12pm · Closed Sun &amp; Mon
+
+            <p class="footer-meta">
+                &copy; <span id="currentYear"></span> Rockin D Gunworks, LLC &middot;
+                <a href="https://maps.google.com/?q=631+Willow+Creek+Rd,+Palmer,+TX+75152" target="_blank" rel="noopener noreferrer">631 Willow Creek Rd, Palmer, TX 75152</a> &middot;
+                <a href="tel:+19729898850">972-989-8850</a><br>
+                Transfers $15 LTC / $20 non-LTC (+$5 flat multi-gun) &middot; Tue–Fri 9am–5pm &middot; Sat 9am–12pm &middot; Closed Sun &amp; Mon
             </p>
         </div>
     </footer>
 
-    <!-- JavaScript -->
     <script>
-        // Set current year in footer
         document.getElementById('currentYear').textContent = new Date().getFullYear();
 
-        // Mobile Menu Toggle
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const menuToggle = document.getElementById('menu-toggle');
         const mobileMenu = document.getElementById('mobile-menu');
         const mobileLinks = document.querySelectorAll('.mobile-link');
 
-        function setMobileMenuOpen(isOpen) {
-            mobileMenu.classList.toggle('hidden', !isOpen);
-            mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+        function setMenuOpen(open) {
+            mobileMenu.classList.toggle('is-open', open);
+            menuToggle.setAttribute('aria-expanded', String(open));
         }
 
-        mobileMenuBtn.addEventListener('click', () => {
-            const isOpen = mobileMenu.classList.contains('hidden');
-            setMobileMenuOpen(isOpen);
+        menuToggle.addEventListener('click', () => {
+            setMenuOpen(!mobileMenu.classList.contains('is-open'));
         });
 
-        // Close mobile menu when a link is clicked
         mobileLinks.forEach(link => {
-            link.addEventListener('click', () => setMobileMenuOpen(false));
+            link.addEventListener('click', () => setMenuOpen(false));
         });
 
-        // Close mobile menu on Escape
         document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
-                setMobileMenuOpen(false);
-                mobileMenuBtn.focus();
+            if (e.key === 'Escape' && mobileMenu.classList.contains('is-open')) {
+                setMenuOpen(false);
+                menuToggle.focus();
             }
         });
-
-        // Navbar blur effect on scroll
-        const navbar = document.getElementById('navbar');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                navbar.classList.add('shadow-lg', 'bg-dark-950/95');
-                navbar.classList.remove('glass-panel');
-            } else {
-                navbar.classList.remove('shadow-lg', 'bg-dark-950/95');
-                navbar.classList.add('glass-panel');
-            }
-        }, { passive: true });
     </script>
 </body>
 </html>
