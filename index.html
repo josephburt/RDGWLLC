@@ -3,14 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#030712">
     <title>Rockin D Gunworks, LLC | Gunsmith in Palmer, TX</title>
     <meta name="description" content="Licensed FFL gunsmith Dwayne Joiner. Firearm repair, restoration, customization, and FFL transfers at 631 Willow Creek Rd, Palmer, TX. Transfers $15 LTC / $20 non-LTC. 20% off cleanings for first responders and military. Call 972-989-8850.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23030712'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23f59e0b' stroke-width='4'/%3E%3Cline x1='32' y1='6' x2='32' y2='20' stroke='%23f59e0b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='32' y1='44' x2='32' y2='58' stroke='%23f59e0b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='6' y1='32' x2='20' y2='32' stroke='%23f59e0b' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='44' y1='32' x2='58' y2='32' stroke='%23f59e0b' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%23f59e0b'/%3E%3C/svg%3E">
     <link rel="canonical" href="https://rockindgunworks.com/">
+    <link rel="preload" as="image" href="images/dwayne-bench-hero.jpg" fetchpriority="high">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://rockindgunworks.com/">
     <meta property="og:title" content="Rockin D Gunworks, LLC | Gunsmith in Palmer, TX">
     <meta property="og:description" content="Licensed FFL gunsmith in Palmer, TX. Transfers $15 LTC / $20 non-LTC. 20% off cleanings for first responders and military.">
     <meta property="og:image" content="https://rockindgunworks.com/images/og-share-graphite.jpg">
+    <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Dwayne Joiner at Rockin D Gunworks, Palmer, Texas">
@@ -104,31 +108,36 @@
 </head>
 <body class="bg-dark-950 text-gray-300 font-sans antialiased overflow-x-hidden">
 
+    <!-- Skip Link -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:bg-brand-500 focus:text-dark-950 focus:font-bold focus:px-4 focus:py-2 focus:rounded-md">
+        Skip to main content
+    </a>
+
     <!-- Navbar -->
-    <nav class="fixed w-full z-50 glass-panel border-b border-gray-800 transition-all duration-300" id="navbar">
+    <nav aria-label="Primary" class="fixed w-full z-50 glass-panel border-b border-gray-800 transition-all duration-300" id="navbar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 <div class="flex-shrink-0 flex items-center">
-                    <a href="#" class="font-heading text-2xl font-bold text-white tracking-wider uppercase flex items-center gap-2">
-                        <i class="fa-solid fa-crosshairs text-brand-500"></i>
+                    <a href="#" class="font-heading text-2xl font-bold text-white tracking-wider uppercase flex items-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded">
+                        <i class="fa-solid fa-crosshairs text-brand-500" aria-hidden="true"></i>
                         Rockin D <span class="text-brand-500">Gunworks</span>
                     </a>
                 </div>
                 
                 <!-- Desktop Menu -->
                 <div class="hidden md:flex items-center space-x-8">
-                    <a href="#services" class="text-sm font-medium hover:text-brand-500 transition-colors uppercase tracking-wide">Services</a>
-                    <a href="#about" class="text-sm font-medium hover:text-brand-500 transition-colors uppercase tracking-wide">Why Us</a>
-                    <a href="#contact" class="text-sm font-medium hover:text-brand-500 transition-colors uppercase tracking-wide">Contact</a>
-                    <a href="tel:972-989-8850" class="flex items-center gap-2 text-brand-500 font-bold px-4 py-2 rounded-md border border-brand-500/30 bg-brand-500/10 hover:bg-brand-500 hover:text-white transition-all">
-                        <i class="fa-solid fa-phone"></i> 972-989-8850
+                    <a href="#services" class="text-sm font-medium hover:text-brand-500 transition-colors uppercase tracking-wide focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded px-1">Services</a>
+                    <a href="#about" class="text-sm font-medium hover:text-brand-500 transition-colors uppercase tracking-wide focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded px-1">Why Us</a>
+                    <a href="#contact" class="text-sm font-medium hover:text-brand-500 transition-colors uppercase tracking-wide focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded px-1">Contact</a>
+                    <a href="tel:+19729898850" class="flex items-center gap-2 text-brand-500 font-bold px-4 py-2 rounded-md border border-brand-500/30 bg-brand-500/10 hover:bg-brand-500 hover:text-white transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i> 972-989-8850
                     </a>
                 </div>
 
                 <!-- Mobile menu button -->
                 <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
-                        <i class="fa-solid fa-bars text-2xl"></i>
+                    <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="text-gray-300 hover:text-white p-2 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <i class="fa-solid fa-bars text-2xl" aria-hidden="true"></i>
                     </button>
                 </div>
             </div>
@@ -140,17 +149,18 @@
                 <a href="#services" class="mobile-link block px-3 py-2 text-base font-medium hover:bg-dark-800 hover:text-brand-500 rounded-md">Services</a>
                 <a href="#about" class="mobile-link block px-3 py-2 text-base font-medium hover:bg-dark-800 hover:text-brand-500 rounded-md">Why Us</a>
                 <a href="#contact" class="mobile-link block px-3 py-2 text-base font-medium hover:bg-dark-800 hover:text-brand-500 rounded-md">Contact</a>
-                <a href="tel:972-989-8850" class="block px-3 py-2 text-base font-medium text-brand-500 hover:bg-dark-800 rounded-md">
-                    <i class="fa-solid fa-phone mr-2"></i> 972-989-8850
+                <a href="tel:+19729898850" class="block px-3 py-2 text-base font-medium text-brand-500 hover:bg-dark-800 rounded-md">
+                    <i class="fa-solid fa-phone mr-2" aria-hidden="true"></i> 972-989-8850
                 </a>
             </div>
         </div>
     </nav>
 
+    <main id="main-content">
     <!-- Hero Section -->
-    <div class="relative pt-20 pb-32 flex content-center items-center justify-center min-h-[90vh]">
-        <div class="absolute top-0 w-full h-full hero-photo">
-            <span id="blackOverlay" class="w-full h-full absolute bg-dark-950/55"></span>
+    <header class="relative pt-20 pb-32 flex content-center items-center justify-center min-h-[90vh]">
+        <div class="absolute top-0 w-full h-full hero-photo" aria-hidden="true">
+            <span id="blackOverlay" class="w-full h-full absolute bg-dark-950/60"></span>
         </div>
         <div class="container relative mx-auto px-4 z-10 text-center">
             <div class="max-w-3xl mx-auto">
@@ -161,20 +171,20 @@
                     Expert Gunsmith <br>
                     <span class="text-brand-500">Services</span>
                 </h1>
-                <p class="mt-4 text-lg md:text-xl text-gray-400 mb-10 font-light">
+                <p class="mt-4 text-lg md:text-xl text-gray-200 mb-10 font-light">
                     Licensed FFL gunsmith Dwayne Joiner. <br class="hidden sm:block"> Firearm repair, restoration, and customization at 631 Willow Creek Rd in Palmer, Texas.
                 </p>
                 <div class="flex justify-center gap-4 flex-col sm:flex-row">
-                    <a href="#contact" class="bg-brand-500 hover:bg-brand-600 text-white font-bold py-4 px-8 rounded uppercase tracking-wider transition-all transform hover:-translate-y-1 shadow-lg shadow-brand-500/30">
+                    <a href="#contact" class="bg-brand-500 hover:bg-brand-600 text-white font-bold py-4 px-8 rounded uppercase tracking-wider transition-all transform hover:-translate-y-1 shadow-lg shadow-brand-500/30 focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
                         Get Your Quote Today
                     </a>
-                    <a href="#services" class="bg-transparent border-2 border-gray-600 hover:border-gray-400 text-white font-bold py-4 px-8 rounded uppercase tracking-wider transition-all">
+                    <a href="#services" class="bg-dark-950/40 border-2 border-gray-400 hover:border-white text-white font-bold py-4 px-8 rounded uppercase tracking-wider transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
                         Explore Services
                     </a>
                 </div>
             </div>
         </div>
-    </div>
+    </header>
 
     <!-- Services Section -->
     <section id="services" class="py-24 bg-dark-900 relative border-t border-gray-800">
@@ -188,7 +198,7 @@
                 <!-- Service 1 -->
                 <div class="bg-dark-800 p-8 rounded-xl border border-gray-800 hover:border-brand-500 transition-all duration-300 group hover:-translate-y-2 shadow-xl shadow-black/20">
                     <div class="w-14 h-14 bg-dark-900 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-500 transition-colors">
-                        <i class="fa-solid fa-wrench text-2xl text-brand-500 group-hover:text-white"></i>
+                        <i class="fa-solid fa-wrench text-2xl text-brand-500 group-hover:text-white" aria-hidden="true"></i>
                     </div>
                     <h3 class="text-xl font-heading font-bold text-white uppercase mb-3 tracking-wide">Firearm Repair</h3>
                     <p class="text-gray-400 leading-relaxed">
@@ -199,7 +209,7 @@
                 <!-- Service 2 -->
                 <div class="bg-dark-800 p-8 rounded-xl border border-gray-800 hover:border-brand-500 transition-all duration-300 group hover:-translate-y-2 shadow-xl shadow-black/20">
                     <div class="w-14 h-14 bg-dark-900 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-500 transition-colors">
-                        <i class="fa-solid fa-cogs text-2xl text-brand-500 group-hover:text-white"></i>
+                        <i class="fa-solid fa-cogs text-2xl text-brand-500 group-hover:text-white" aria-hidden="true"></i>
                     </div>
                     <h3 class="text-xl font-heading font-bold text-white uppercase mb-3 tracking-wide">Custom Modifications</h3>
                     <p class="text-gray-400 leading-relaxed">
@@ -210,7 +220,7 @@
                 <!-- Service 3 -->
                 <div class="bg-dark-800 p-8 rounded-xl border border-gray-800 hover:border-brand-500 transition-all duration-300 group hover:-translate-y-2 shadow-xl shadow-black/20">
                     <div class="w-14 h-14 bg-dark-900 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-500 transition-colors">
-                        <i class="fa-solid fa-wand-magic-sparkles text-2xl text-brand-500 group-hover:text-white"></i>
+                        <i class="fa-solid fa-wand-magic-sparkles text-2xl text-brand-500 group-hover:text-white" aria-hidden="true"></i>
                     </div>
                     <h3 class="text-xl font-heading font-bold text-white uppercase mb-3 tracking-wide">Restoration Services</h3>
                     <p class="text-gray-400 leading-relaxed">
@@ -221,7 +231,7 @@
                 <!-- Service 4 -->
                 <div class="bg-dark-800 p-8 rounded-xl border border-gray-800 hover:border-brand-500 transition-all duration-300 group hover:-translate-y-2 shadow-xl shadow-black/20">
                     <div class="w-14 h-14 bg-dark-900 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-500 transition-colors">
-                        <i class="fa-solid fa-bullseye text-2xl text-brand-500 group-hover:text-white"></i>
+                        <i class="fa-solid fa-bullseye text-2xl text-brand-500 group-hover:text-white" aria-hidden="true"></i>
                     </div>
                     <h3 class="text-xl font-heading font-bold text-white uppercase mb-3 tracking-wide">Accuracy Tuning</h3>
                     <p class="text-gray-400 leading-relaxed">
@@ -232,7 +242,7 @@
                 <!-- Service 5 -->
                 <div class="bg-dark-800 p-8 rounded-xl border border-gray-800 hover:border-brand-500 transition-all duration-300 group hover:-translate-y-2 shadow-xl shadow-black/20">
                     <div class="w-14 h-14 bg-dark-900 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-500 transition-colors">
-                        <i class="fa-solid fa-shield-halved text-2xl text-brand-500 group-hover:text-white"></i>
+                        <i class="fa-solid fa-shield-halved text-2xl text-brand-500 group-hover:text-white" aria-hidden="true"></i>
                     </div>
                     <h3 class="text-xl font-heading font-bold text-white uppercase mb-3 tracking-wide">Cleaning & Maintenance</h3>
                     <p class="text-gray-400 leading-relaxed">
@@ -243,7 +253,7 @@
                 <!-- Service 6 -->
                 <div class="bg-dark-800 p-8 rounded-xl border border-gray-800 hover:border-brand-500 transition-all duration-300 group hover:-translate-y-2 shadow-xl shadow-black/20">
                     <div class="w-14 h-14 bg-dark-900 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-500 transition-colors">
-                        <i class="fa-solid fa-file-invoice text-2xl text-brand-500 group-hover:text-white"></i>
+                        <i class="fa-solid fa-file-invoice text-2xl text-brand-500 group-hover:text-white" aria-hidden="true"></i>
                     </div>
                     <h3 class="text-xl font-heading font-bold text-white uppercase mb-3 tracking-wide">FFL Transfers</h3>
                     <p class="text-gray-400 leading-relaxed mb-4">
@@ -271,49 +281,49 @@
                     <ul class="space-y-4 mb-12">
                         <li class="flex items-center gap-4 text-lg text-gray-300">
                             <span class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-500/20 text-brand-500 flex items-center justify-center">
-                                <i class="fa-solid fa-check"></i>
+                                <i class="fa-solid fa-check" aria-hidden="true"></i>
                             </span>
                             Licensed FFL gunsmith and transfers
                         </li>
                         <li class="flex items-center gap-4 text-lg text-gray-300">
                             <span class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-500/20 text-brand-500 flex items-center justify-center">
-                                <i class="fa-solid fa-check"></i>
+                                <i class="fa-solid fa-check" aria-hidden="true"></i>
                             </span>
                             20% off cleanings for first responders and military
                         </li>
                         <li class="flex items-center gap-4 text-lg text-gray-300">
                             <span class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-500/20 text-brand-500 flex items-center justify-center">
-                                <i class="fa-solid fa-check"></i>
+                                <i class="fa-solid fa-check" aria-hidden="true"></i>
                             </span>
                             Quality workmanship guaranteed
                         </li>
                         <li class="flex items-center gap-4 text-lg text-gray-300">
                             <span class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-500/20 text-brand-500 flex items-center justify-center">
-                                <i class="fa-solid fa-check"></i>
+                                <i class="fa-solid fa-check" aria-hidden="true"></i>
                             </span>
                             Competitive pricing
                         </li>
                         <li class="flex items-center gap-4 text-lg text-gray-300">
                             <span class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-500/20 text-brand-500 flex items-center justify-center">
-                                <i class="fa-solid fa-check"></i>
+                                <i class="fa-solid fa-check" aria-hidden="true"></i>
                             </span>
                             Fast turnaround times
                         </li>
                         <li class="flex items-center gap-4 text-lg text-gray-300">
                             <span class="flex-shrink-0 w-8 h-8 rounded-full bg-brand-500/20 text-brand-500 flex items-center justify-center">
-                                <i class="fa-solid fa-check"></i>
+                                <i class="fa-solid fa-check" aria-hidden="true"></i>
                             </span>
                             All makes and models accepted
                         </li>
                     </ul>
 
-                    <img src="images/dwayne-bench.jpg" alt="Dwayne Joiner at the workbench at Rockin D Gunworks" class="w-full h-80 object-cover object-[18%_12%] rounded-xl border border-gray-800 mb-8">
+                    <img src="images/dwayne-bench.jpg" alt="Dwayne Joiner at the workbench at Rockin D Gunworks" width="768" height="1024" loading="lazy" decoding="async" class="w-full h-80 object-cover object-[18%_12%] rounded-xl border border-gray-800 mb-8">
 
                     <div class="bg-dark-800 p-8 rounded-xl border border-gray-800">
                         <h3 class="text-xl font-heading font-bold text-white uppercase mb-6 flex items-center gap-3">
-                            <i class="fa-regular fa-clock text-brand-500"></i> Business Hours
+                            <i class="fa-regular fa-clock text-brand-500" aria-hidden="true"></i> Business Hours
                         </h3>
-                        <div class="space-y-3 text-gray-400">
+                        <div class="space-y-3 text-gray-300">
                             <div class="flex justify-between border-b border-gray-700 pb-2">
                                 <span>Monday</span>
                                 <span class="text-brand-500 font-medium">Closed</span>
@@ -336,7 +346,7 @@
 
                 <!-- Contact Info Panel -->
                 <div class="rounded-2xl overflow-hidden border border-gray-800 bg-dark-800 flex flex-col">
-                    <img src="images/dwayne-door-portrait-graphite.jpg" alt="Dwayne Joiner at Rockin D Gunworks, Palmer, Texas" class="w-full">
+                    <img src="images/dwayne-door-portrait-graphite.jpg" alt="Dwayne Joiner at Rockin D Gunworks, Palmer, Texas" width="410" height="337" loading="lazy" decoding="async" class="w-full h-auto">
                     <div class="p-8 sm:p-12">
                         <h2 class="text-3xl font-heading font-bold text-white uppercase tracking-wider mb-2">Get In Touch</h2>
                         <p class="text-brand-500 font-medium uppercase tracking-widest text-sm mb-8">Rockin D Gunworks, LLC</p>
@@ -344,10 +354,10 @@
                         <div class="space-y-6">
                             <div class="flex items-start gap-4">
                                 <div class="w-12 h-12 rounded-lg bg-dark-900 border border-gray-700 flex items-center justify-center flex-shrink-0 text-brand-500">
-                                    <i class="fa-solid fa-user-tie text-xl"></i>
+                                    <i class="fa-solid fa-user-tie text-xl" aria-hidden="true"></i>
                                 </div>
                                 <div>
-                                    <h4 class="text-gray-400 text-sm uppercase tracking-wider">Master Gunsmith</h4>
+                                    <h3 class="text-gray-400 text-sm uppercase tracking-wider">Master Gunsmith</h3>
                                     <p class="text-white font-medium text-lg">Dwayne Joiner</p>
                                     <p class="text-brand-500 text-sm mt-1">Licensed FFL</p>
                                 </div>
@@ -355,20 +365,20 @@
                             
                             <div class="flex items-start gap-4">
                                 <div class="w-12 h-12 rounded-lg bg-dark-900 border border-gray-700 flex items-center justify-center flex-shrink-0 text-brand-500">
-                                    <i class="fa-solid fa-phone text-xl"></i>
+                                    <i class="fa-solid fa-phone text-xl" aria-hidden="true"></i>
                                 </div>
                                 <div>
-                                    <h4 class="text-gray-400 text-sm uppercase tracking-wider">Phone</h4>
-                                    <a href="tel:972-989-8850" class="text-white font-medium text-lg hover:text-brand-500 transition">972-989-8850</a>
+                                    <h3 class="text-gray-400 text-sm uppercase tracking-wider">Phone</h3>
+                                    <a href="tel:+19729898850" class="text-white font-medium text-lg hover:text-brand-500 transition">972-989-8850</a>
                                 </div>
                             </div>
                             
                             <div class="flex items-start gap-4">
                                 <div class="w-12 h-12 rounded-lg bg-dark-900 border border-gray-700 flex items-center justify-center flex-shrink-0 text-brand-500">
-                                    <i class="fa-solid fa-location-dot text-xl"></i>
+                                    <i class="fa-solid fa-location-dot text-xl" aria-hidden="true"></i>
                                 </div>
                                 <div>
-                                    <h4 class="text-gray-400 text-sm uppercase tracking-wider">Location</h4>
+                                    <h3 class="text-gray-400 text-sm uppercase tracking-wider">Location</h3>
                                     <a href="https://maps.google.com/?q=631+Willow+Creek+Rd,+Palmer,+TX+75152" target="_blank" rel="noopener noreferrer" class="text-white font-medium text-lg hover:text-brand-500 transition">
                                         631 Willow Creek Rd<br>Palmer, TX 75152
                                     </a>
@@ -381,130 +391,73 @@
         </div>
     </section>
 
-    <!-- Contact Form Section -->
+    <!-- Contact CTA Section -->
     <section id="contact" class="py-24 bg-dark-900 border-t border-gray-800">
         <div class="container mx-auto px-4 max-w-4xl">
             <div class="text-center mb-12">
                 <h2 class="text-3xl md:text-5xl font-heading font-bold text-white uppercase tracking-wider mb-4">Request a <span class="text-brand-500">Quote</span></h2>
-                <p class="text-gray-400 text-lg max-w-2xl mx-auto">Call <a href="tel:972-989-8850" class="text-brand-500 font-medium hover:text-brand-600">972-989-8850</a> to discuss your project. You can still leave details below — until the shop inbox is connected, please call so nothing gets lost.</p>
-                <a href="tel:972-989-8850" class="inline-flex items-center gap-2 mt-6 bg-brand-500 hover:bg-brand-600 text-white font-bold py-3 px-6 rounded uppercase tracking-wider transition-all">
-                    <i class="fa-solid fa-phone"></i> Call now
-                </a>
+                <p class="text-gray-300 text-lg max-w-2xl mx-auto">Online quotes aren’t live yet—call or text Dwayne directly at <a href="tel:+19729898850" class="text-brand-500 font-medium hover:text-brand-600">972-989-8850</a> so your request never gets lost.</p>
                 <div class="w-24 h-1 bg-brand-500 mx-auto rounded-full mt-6"></div>
             </div>
 
             <div class="bg-dark-800 p-8 md:p-12 rounded-2xl border border-gray-800 shadow-2xl">
-                <form id="quoteForm" class="space-y-6">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <!-- Full Name -->
-                        <div>
-                            <label for="fullName" class="block text-sm font-medium text-gray-400 mb-2 uppercase tracking-wide">Full Name *</label>
-                            <input type="text" id="fullName" required
-                                class="w-full bg-dark-900 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors"
-                                placeholder="John Doe">
-                        </div>
-                        
-                        <!-- Email Address -->
-                        <div>
-                            <label for="email" class="block text-sm font-medium text-gray-400 mb-2 uppercase tracking-wide">Email Address *</label>
-                            <input type="email" id="email" required
-                                class="w-full bg-dark-900 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors"
-                                placeholder="john@example.com">
-                        </div>
-                    </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
+                    <a href="tel:+19729898850" class="bg-brand-500 hover:bg-brand-600 text-white font-bold py-4 px-6 rounded-lg uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-lg shadow-brand-500/30 focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                        <span>Call Now</span>
+                    </a>
+                    <a href="sms:+19729898850" class="bg-dark-900 hover:bg-gray-800 border border-gray-700 hover:border-brand-500 text-white font-bold py-4 px-6 rounded-lg uppercase tracking-wider transition-all flex items-center justify-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <i class="fa-solid fa-comment-sms text-brand-500" aria-hidden="true"></i>
+                        <span>Text Shop</span>
+                    </a>
+                    <a href="https://maps.google.com/?q=631+Willow+Creek+Rd,+Palmer,+TX+75152" target="_blank" rel="noopener noreferrer" class="bg-dark-900 hover:bg-gray-800 border border-gray-700 hover:border-brand-500 text-white font-bold py-4 px-6 rounded-lg uppercase tracking-wider transition-all flex items-center justify-center gap-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500">
+                        <i class="fa-solid fa-location-dot text-brand-500" aria-hidden="true"></i>
+                        <span>Directions</span>
+                    </a>
+                </div>
 
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <!-- Phone Number -->
-                        <div>
-                            <label for="phone" class="block text-sm font-medium text-gray-400 mb-2 uppercase tracking-wide">Phone Number</label>
-                            <input type="tel" id="phone"
-                                class="w-full bg-dark-900 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors"
-                                placeholder="(123) 456-7890">
-                        </div>
-
-                        <!-- Service Needed -->
-                        <div>
-                            <label for="service" class="block text-sm font-medium text-gray-400 mb-2 uppercase tracking-wide">Service Needed *</label>
-                            <div class="relative">
-                                <select id="service" required
-                                    class="w-full bg-dark-900 border border-gray-700 rounded-lg px-4 py-3 text-white appearance-none focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors cursor-pointer">
-                                    <option value="" disabled selected>Select a service...</option>
-                                    <option value="Firearm Repair">Firearm Repair</option>
-                                    <option value="Custom Modifications">Custom Modifications</option>
-                                    <option value="Restoration Services">Restoration Services</option>
-                                    <option value="Accuracy Tuning">Accuracy Tuning</option>
-                                    <option value="Cleaning & Maintenance">Cleaning & Maintenance</option>
-                                    <option value="FFL Transfer">FFL Transfer</option>
-                                    <option value="Consultation">Consultation</option>
-                                    <option value="Other">Other</option>
-                                </select>
-                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-400">
-                                    <i class="fa-solid fa-chevron-down text-sm"></i>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Firearm Details -->
-                    <div>
-                        <label for="firearmDetails" class="block text-sm font-medium text-gray-400 mb-2 uppercase tracking-wide">Firearm Details (Make/Model/Caliber)</label>
-                        <input type="text" id="firearmDetails"
-                            class="w-full bg-dark-900 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors"
-                            placeholder="e.g. Remington 700, .308">
-                    </div>
-
-                    <!-- Project Description -->
-                    <div>
-                        <label for="description" class="block text-sm font-medium text-gray-400 mb-2 uppercase tracking-wide">Project Description *</label>
-                        <textarea id="description" rows="5" required
-                            class="w-full bg-dark-900 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors resize-none"
-                            placeholder="Please describe what you need done..."></textarea>
-                    </div>
-
-                    <!-- Submit Button -->
-                    <button type="submit" 
-                        class="w-full bg-brand-500 hover:bg-brand-600 text-white font-bold py-4 px-8 rounded-lg uppercase tracking-wider transition-all transform hover:-translate-y-1 shadow-lg shadow-brand-500/30 flex justify-center items-center gap-2">
-                        <span>Send Message</span>
-                        <i class="fa-solid fa-paper-plane"></i>
-                    </button>
-                </form>
+                <div class="border-t border-gray-700 pt-8">
+                    <h3 class="text-lg font-heading font-bold text-white uppercase tracking-wider mb-4">Helpful Details to Have Ready</h3>
+                    <ul class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-gray-300">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-brand-500 mt-1" aria-hidden="true"></i>
+                            <span><strong class="text-white">Firearm details:</strong> Make, model, and caliber</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-brand-500 mt-1" aria-hidden="true"></i>
+                            <span><strong class="text-white">Service needed:</strong> Repair, cleaning, custom work, or restoration</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-brand-500 mt-1" aria-hidden="true"></i>
+                            <span><strong class="text-white">FFL transfers:</strong> Bring a valid ID (and Texas LTC if applicable)</span>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer class="bg-dark-950 border-t border-gray-800 py-8">
         <div class="container mx-auto px-4 text-center">
-            <a href="#" class="font-heading text-xl font-bold text-white tracking-wider uppercase flex items-center justify-center gap-2 mb-6">
-                <i class="fa-solid fa-crosshairs text-brand-500"></i>
+            <a href="#" class="font-heading text-xl font-bold text-white tracking-wider uppercase flex items-center justify-center gap-2 mb-6 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded w-fit mx-auto px-2">
+                <i class="fa-solid fa-crosshairs text-brand-500" aria-hidden="true"></i>
                 Rockin D <span class="text-brand-500">Gunworks</span>
             </a>
-            <p class="text-gray-500 text-sm mb-2">
+            <p class="text-gray-400 text-sm mb-2">
                 © <span id="currentYear"></span> Rockin D Gunworks, LLC. All rights reserved.
             </p>
-            <p class="text-gray-400 text-sm mb-2">
+            <p class="text-gray-300 text-sm mb-2">
                 <a href="https://maps.google.com/?q=631+Willow+Creek+Rd,+Palmer,+TX+75152" target="_blank" rel="noopener noreferrer" class="hover:text-brand-500 transition">631 Willow Creek Rd, Palmer, TX 75152</a>
-                <span class="text-gray-600"> · </span>
-                <a href="tel:972-989-8850" class="hover:text-brand-500 transition">972-989-8850</a>
+                <span class="text-gray-500"> · </span>
+                <a href="tel:+19729898850" class="hover:text-brand-500 transition">972-989-8850</a>
             </p>
-            <p class="text-gray-600 text-sm">
+            <p class="text-gray-400 text-sm">
                 Licensed FFL · Transfers $15 LTC / $20 non-LTC · Tue–Fri 9am–5pm · Sat 9am–12pm · Closed Sun &amp; Mon
             </p>
         </div>
     </footer>
-
-    <!-- Custom Message Box (Toast Notification) -->
-    <div id="toastMessage" class="fixed bottom-5 right-5 transform translate-y-20 opacity-0 transition-all duration-300 z-50 pointer-events-none">
-        <div class="bg-dark-800 border-l-4 border-brand-500 p-4 rounded shadow-2xl flex items-center gap-4">
-            <div class="text-brand-500">
-                <i class="fa-solid fa-phone text-2xl"></i>
-            </div>
-            <div>
-                <h4 class="text-white font-bold">Please call 972-989-8850</h4>
-                <p class="text-gray-300 text-sm">Online quotes are not live yet. Call so your request doesn’t get lost.</p>
-            </div>
-        </div>
-    </div>
 
     <!-- JavaScript -->
     <script>
@@ -516,39 +469,27 @@
         const mobileMenu = document.getElementById('mobile-menu');
         const mobileLinks = document.querySelectorAll('.mobile-link');
 
+        function setMobileMenuOpen(isOpen) {
+            mobileMenu.classList.toggle('hidden', !isOpen);
+            mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+        }
+
         mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
+            const isOpen = mobileMenu.classList.contains('hidden');
+            setMobileMenuOpen(isOpen);
         });
 
         // Close mobile menu when a link is clicked
         mobileLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
+            link.addEventListener('click', () => setMobileMenuOpen(false));
         });
 
-        // Form Submission Logic
-        const form = document.getElementById('quoteForm');
-        const toastMessage = document.getElementById('toastMessage');
-        let toastTimeout;
-
-        function showToast() {
-            // Reset state
-            clearTimeout(toastTimeout);
-            toastMessage.classList.remove('translate-y-20', 'opacity-0');
-            toastMessage.classList.add('translate-y-0', 'opacity-100');
-
-            // Hide after 4 seconds
-            toastTimeout = setTimeout(() => {
-                toastMessage.classList.remove('translate-y-0', 'opacity-100');
-                toastMessage.classList.add('translate-y-20', 'opacity-0');
-            }, 4000);
-        }
-
-        form.addEventListener('submit', (e) => {
-            e.preventDefault();
-            showToast();
-            form.reset();
+        // Close mobile menu on Escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+                setMobileMenuOpen(false);
+                mobileMenuBtn.focus();
+            }
         });
 
         // Navbar blur effect on scroll
@@ -561,7 +502,7 @@
                 navbar.classList.remove('shadow-lg', 'bg-dark-950/95');
                 navbar.classList.add('glass-panel');
             }
-        });
+        }, { passive: true });
     </script>
 </body>
 </html>
